@@ -3004,6 +3004,11 @@
                     "text": "\r\nA-CDM IN USE. ALL DEPARTURES SHALL SUBMIT THEIR TOBT @VDGS.",
                     "ordinal": 15,
                     "enabled": false
+                },
+                {
+                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT GROUND WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION.",
+                    "ordinal": 15,
+                    "enabled": false
                 }
             ]
         },
@@ -3768,6 +3773,11 @@
                 {
                     "text": "\r\nA-CDM IN USE. ALL DEPARTURES SHALL SUBMIT THEIR TOBT @VDGS.",
                     "ordinal": 14,
+                    "enabled": false
+                },
+                {
+                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT GROUND WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION.",
+                    "ordinal": 15,
                     "enabled": false
                 }
             ]
