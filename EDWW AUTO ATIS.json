@@ -3006,7 +3006,7 @@
                     "enabled": false
                 },
                 {
-                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT GROUND WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION.",
+                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT GROUND WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION AND ACFT TYPE.",
                     "ordinal": 15,
                     "enabled": false
                 }
@@ -3776,7 +3776,7 @@
                     "enabled": false
                 },
                 {
-                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT GROUND WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION.",
+                    "text": "\r\nTO REQUEST MYSTERY DESTINATION CONTACT DELIVERY WITH REQUEST SHORT, MEDIUM OR LONG MYSTERY DESTINATION AND ACFT TYPE.",
                     "ordinal": 15,
                     "enabled": false
                 }
